@@ -1,5 +1,14 @@
 const $ = (sel) => document.querySelector(sel);
 
+// Copyright year: keep the footer current without a rebuild.
+(() => {
+  const current = new Date().getFullYear();
+  document.querySelectorAll("[data-site-year]").forEach((el) => {
+    const start = parseInt(el.getAttribute("data-year-start") || "", 10);
+    el.textContent = start && start < current ? `${start}\u2013${current}` : String(current);
+  });
+})();
+
 // ============================================================
 // Auth bootstrap + device binding
 // ============================================================
