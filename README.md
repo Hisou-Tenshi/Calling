@@ -457,4 +457,4 @@ Calling 的 3 个运行时 workflow（`telegram_webhook.yml`、`perception_trigg
 - Calling 作为 `https://calling.hisoutenshi.uk/` 提供服务时，同时适用主站的 [服务条款](https://hisoutenshi.uk/terms-and-conditions/)、[隐私政策](https://hisoutenshi.uk/privacy-policy/) 与 [文本内容条款](https://hisoutenshi.uk/terms-and-conditions/#content-license)：代码许可保持 AGPL，主站政策覆盖下的原创非代码网页文字为 All Rights Reserved + No Capture（NC 指 No Capture，非 NonCommercial）。
 - 主站隐私政策已具体说明 Calling 的密码/GitHub OAuth 登录、`calling_session` 与 `calling_device_id`、会话与 RAG 上传存储、向模型/搜索提供商转发内容以及服务端日志等处理；政策泛化覆盖 `*.hisoutenshi.uk` 现有及未来所有子域名与根域名下所有现有及未来文件夹/路径。
 
-<p align="center"><sub>Copyright © 2026 緋想天子 (Hisou-Tenshi) · 最后更新 2026-09</sub></p>
+<p align="center"><sub>Copyright © 2026–2027 緋想天子 (Hisou-Tenshi) · 最后更新 2027-01</sub></p>
